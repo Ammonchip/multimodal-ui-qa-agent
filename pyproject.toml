@@ -1,0 +1,29 @@
+[project]
+name = "multimodal-ui-qa-agent"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Paulo Vitor", email = "paulounsquadron@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-core>=1.8.5",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.25",
+    "openai>=3.62.2",
+    "pillow>=13.0.0",
+    "playwright>=1.65.3",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+multimodal-ui-qa-agent = "multimodal_ui_qa_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
